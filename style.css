@@ -1,10 +1,15 @@
+/* General Page Styling */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #fffaf5;
     color: #333333;
     margin: 0;
     padding: 0;
+    line-height: 1.6;
 }
+
+/* Header */
 
 header {
     background-color: #8b5e3c;
@@ -14,98 +19,182 @@ header {
     border-bottom: 4px solid #d4a373;
 }
 
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+/* Navigation */
+
 nav {
     background-color: #d4a373;
-    text-align: center;
-    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 12px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 15px;
+    font-weight: bold;
 }
 
-main {
-    max-width: 1000px;
-    margin: auto;
-    padding: 20px;
-}
-
-
-footer {
-    background-color: #8b5e3c;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-@media (max-width: 768px) {
-    nav {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    main {
-        padding: 10px;
-    }
-}
-h1 {
-    font-size: 3rem;
-    margin-bottom: 20px;
-}
-
-
-h2 {
+nav a:hover {
     color: #8b5e3c;
 }
 
-h3 {
-    color: #8b5e3c;
-}
+/* Main Content */
 
-figure {
-    text-align: center;
-}
-
-figcaption {
-    font-style: italic;
-    padding: 10px;
-}
-img {
-    max-width: 500px;
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-    display: block;
-    margin: 20px auto;
-}
-figure {
-    text-align: center;
-    margin: 20px 0;
-}
 main {
     max-width: 1100px;
     margin: auto;
     padding: 30px;
 }
 
-h2 {
-    color: #8b5e3c;
-}
-
+h2,
 h3 {
     color: #8b5e3c;
 }
-nav a:hover {
+
+/* Images */
+
+img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+figure {
+    text-align: center;
+    margin: 20px 0;
+}
+
+figcaption {
+    font-style: italic;
+}
+
+/* Favorite Treat Section */
+
+.favorites-card {
+    background-color: #f7efe8;
+    border: 2px solid #d4a373;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px 0;
+    text-align: center;
+}
+
+.favorites-card button {
+    background-color: #b4753e;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.favorites-card button:hover {
+    background-color: #8b5e3c;
+}
+
+#favoriteResult {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
     color: #8b5e3c;
+}
+
+/* Form Styling */
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+fieldset {
+    border: 2px solid #d4a373;
+    padding: 20px;
+}
+
+legend {
+    color: #8b5e3c;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+input[type="submit"] {
+    background-color: #8b5e3c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: auto;
+    padding: 12px 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: #6b452b;
+}
+
+/* Validation Errors */
+
+.error {
+    color: red;
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .favorites-card button {
+        width: 100%;
+        max-width: 250px;
+    }
 }

@@ -1,25 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
     <h1>North Star Bakery</h1>
 
     <nav>
-        <a href="index.html">Home</a> 
-        <a href="products.html">Products</a> 
-        <a href="about.html">About</a> 
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 
 <main>
+
     <h2>Welcome to North Star Bakery</h2>
 
     <p>
@@ -27,66 +30,95 @@
         and cakes made daily with quality ingredients.
     </p>
 
+        <section id="favorites" class="favorites-card">
+
+        <h2>🍞 Find Your Favorite Bakery Item</h2>
+
+        <p>
+            Click a bakery item below to discover why customers love it!
+        </p>
+
+        <button onclick="selectTreat('Cupcake')">🧁 Cupcake</button>
+
+        <button onclick="selectTreat('Croissant')">🥐 Croissant</button>
+
+        <button onclick="selectTreat('Cookie')">🍪 Cookie</button>
+
+        <button onclick="selectTreat('Muffin')">🫐 Muffin</button>
+
+        <button onclick="selectTreat('Cake')">🎂 Cake</button>
+
+        <button onclick="selectTreat('Signature Loaf')">🍞 Signature Loaf</button>
+
+        <p id="favoriteResult">
+            Select a bakery item to see details.
+        </p>
+
+    </section>
+
     <h3>What We're Known For</h3>
+
     <p>
         Our bakery is known for handmade breads, delicious pastries,
         and custom cakes made fresh every day.
     </p>
 
     <h3>Hours & Location</h3>
+
     <p>
         Monday-Saturday: 7:00 AM - 6:00 PM<br>
         123 Main Street, North Star, MN
     </p>
 
     <h3>Featured Item of the Week</h3>
+
     <p>
         Try our Signature Loaf, made from locally sourced ingredients
         and baked fresh every morning.
     </p>
-<h3>Bakery Storefront</h3>
 
-<img src="media/bakery-storefront_c.png"
-alt="Front entrance of North Star Bakery"
-width="400">
+    <h3>Bakery Storefront</h3>
 
-<h3>Signature Loaf</h3>
+    <img src="media/bakery-storefront_c.png"
+         alt="Front entrance of North Star Bakery">
 
-<figure>
-    <img src="media/bakery-signature-loaf_c.png"
-    alt="Freshly baked signature loaf"
-    width="400">
+    <h3>Signature Loaf</h3>
 
-    <figcaption>
-        Our Signature Loaf is baked fresh every morning using locally sourced ingredients.
-    </figcaption>
-</figure>
+    <figure>
+        <img src="media/bakery-signature-loaf_c.png"
+             alt="Freshly baked signature loaf">
 
-<h3>Featured Bakery Item</h3>
+        <figcaption>
+            Our Signature Loaf is baked fresh every morning using locally sourced ingredients.
+        </figcaption>
+    </figure>
 
-<picture>
-    <source media="(min-width: 800px)"
-    srcset="media/bakery-feature-large_c.png">
+    <h3>Featured Bakery Item</h3>
 
-    <img src="media/bakery-feature-small_c.png"
-    alt="Featured bakery item"
-    width="400">
-</picture>
+    <picture>
+        <source media="(min-width: 800px)"
+                srcset="media/bakery-feature-large_c.png">
 
-<h3>Behind the Scenes</h3>
+        <img src="media/bakery-feature-small_c.png"
+             alt="Featured bakery item">
+    </picture>
 
-<video width="400" controls>
-    <source src="media/bakery-behind-scenes_c.mp4" type="video/mp4">
+    <h3>Behind the Scenes</h3>
 
-    Your browser does not support the video element.
-</video>
+    <video controls width="600">
+        <source src="media/bakery-behind-scenes_c.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
 
 
 </main>
 
 <footer>
-    <p>&copy; 2026 North Star Bakery</p>
+    <p>&copy; 2026 North Star Bakery. Freshly baked favorites every day.</p>
 </footer>
 
+<script src="script.js"></script>
+
 </body>
+
 </html>
